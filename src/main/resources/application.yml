@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: "vid-harbor"
+logging:
+  level:
+    root: "INFO"
+management:
+  endpoints:
+    access:
+      default: "none"
+  endpoint:
+    health:
+      access: "read-only"
+server:
+  port: 9001
+content-storage: "min-io"
+s3-mock:
+  endpoint-uri: "http://localhost:8001"
+  region: "us-east-1"
+  access-key: "accessKey"
+  secret-key: "secretKey"
+  root-directory: "./s3-root-directory"
+  retain-files-on-exit: false
+min-io:
+  endpoint-uri: "http://localhost:32772"
+  region: "us-east-1"
+  access-key: "admin"
+  secret-key: "admin123"
